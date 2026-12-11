@@ -42,6 +42,12 @@ You can see the `Time documentation` folder if you want to evaluate my process d
 
 Download everything by clicking the green CODE <> button and selecting Download ZIP. Extract the ZIP file, then open the .html file inside the src folder using your favorite browser (I would recommend firefox)
 
-:D.
+## Midi Connection
+
+You can connect a piano midi, just connect your piano to your pc and restart the browser (chrck if your browser has compatibility with the Web Midi Api if it does not work)
+
+## Music Box
+
+You have a music box where you can personalize a lot of things, check it
 
 :D
