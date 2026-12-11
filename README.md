@@ -38,4 +38,10 @@ Attribution is greatly appreciated. If you use this project, mentioning the orig
 
 You can see the `Time documentation` folder if you want to evaluate my process doing this
 
+## How to run it locally
+
+Download everything by clicking the green CODE <> button and selecting Download ZIP. Extract the ZIP file, then open the .html file inside the src folder using your favorite browser (I would recommend firefox)
+
+:D.
+
 :D
